@@ -1,0 +1,6 @@
+services:
+  aws_project01:
+    image: yanvelasco/aws_project01:1.0.0
+    restart: unless-stopped
+volumes:
+  mysql-data:
